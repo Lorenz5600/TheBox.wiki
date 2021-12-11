@@ -2,9 +2,9 @@
 
 ## Parameters
 * [Grid options](grid-options)
-  * GridWidth
-  * GridDepth
-  * GridHeight
+  * [GridWidth](grid-options#gridwidth)
+  * [GridDepth](grid-options#griddepth)
+  * [GridHeight](grid-options#gridheight)
 * Box
   * Width
   * Depth
