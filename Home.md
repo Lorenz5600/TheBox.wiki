@@ -1,7 +1,7 @@
 # Welcome to The Box!
 
 ## Parameters
-* Grid options
+* [Grid options](grid-options)
   * GridWidth
   * GridDepth
   * GridHeight
