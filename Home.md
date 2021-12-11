@@ -1,2 +1,2 @@
-# TheBox documentation
+# The Box manual
 
