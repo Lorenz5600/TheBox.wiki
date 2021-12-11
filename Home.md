@@ -1,2 +1,2 @@
-# The Box manual
+# Welcome to The Box!
 
