@@ -64,7 +64,7 @@ Defines the nmumber of walls along the Width axis (X) as well as their individua
 - A number (0-9) char defines the height of a wall: 0=off, 9=full height.
 - Spacing is done by dividing the box' width by the number of walls. Example: A value of "5" creates a single wall with half height in the middle, "050" does the same. But a value of "005" will create a wall in the right 1/4 of the box.
 
-[[/images/segments005.png|/images/segments005.png]]
+[[/images/segments005.png]]
 
 Just play with this, you'll get the trick.
 
